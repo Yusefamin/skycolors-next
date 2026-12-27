@@ -1,7 +1,7 @@
 import { Container, ImageBox } from "@/components/ui";
-import type { HomeContent } from "@/content/home";
+import type { SiteContent } from "@/content";
 
-export default function MissionVision({ t }: { t: HomeContent["missionVision"] }) {
+export default function MissionVision({ t }: { t: SiteContent["mission"] }) {
   return (
     <Container id="3d0c4900" parent>
       <Container id="b37c922" boxed>
@@ -10,8 +10,8 @@ export default function MissionVision({ t }: { t: HomeContent["missionVision"] }
             id="5f803d91"
             className="elementor-position-right elementor-vertical-align-top"
             image={{ src: "Group-1000000994.png", width: 38, height: 32 }}
-            title={t.box1.title}
-            text={t.box1.text}
+            title={t.missionTitle}
+            text={t.missionText}
           />
         </Container>
         <Container id="4b7e71d4" animation="fadeInDown">
@@ -19,8 +19,8 @@ export default function MissionVision({ t }: { t: HomeContent["missionVision"] }
             id="5c049266"
             className="elementor-position-right elementor-vertical-align-top"
             image={{ src: "Group-1000000994.png", width: 38, height: 32 }}
-            title={t.box2.title}
-            text={t.box2.text}
+            title={t.visionTitle}
+            text={t.visionText}
           />
         </Container>
       </Container>
