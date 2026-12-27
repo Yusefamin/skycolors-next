@@ -1,12 +1,11 @@
 import type { ReactNode } from "react";
 import { asset, cx } from "@/lib/cx";
-import { MAP_ADDRESS, SOCIAL_LINKS } from "@/content/site";
+import type { Photo } from "@/content";
 
 /**
  * Small building blocks used by every section.
  * `id` links a block to its rules in /styles (".elementor-element-<id>").
  */
-export type ImageData = { src: string; width: number; height: number };
 type BlockProps = {
   id: string;
   /** HTML id, used by the menu links (#products, #contact…). */
@@ -102,7 +101,7 @@ export function ImageBox({
   as: Tag = "h3",
   href,
   ...block
-}: BlockProps & { image?: ImageData; title?: string; text?: string; as?: "h2" | "h3" | "h4"; href?: string }) {
+}: BlockProps & { image?: Photo; title?: string; text?: string; as?: "h2" | "h3" | "h4"; href?: string }) {
   return (
     <Widget type="image-box" {...block}>
       <div className="elementor-image-box-wrapper">
@@ -162,34 +161,37 @@ export function LinkList({ links, inline, ...block }: BlockProps & { links: { la
   );
 }
 
-export function GoogleMap(block: BlockProps) {
+export function GoogleMap({ address, ...block }: BlockProps & { address: string }) {
   return (
     <Widget type="google_maps" {...block}>
       <div className="elementor-custom-embed">
         <iframe
           loading="lazy"
-          src={`https://maps.google.com/maps?q=${encodeURIComponent(MAP_ADDRESS)}&t=m&z=10&output=embed&iwloc=near`}
-          title={MAP_ADDRESS}
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=m&z=10&output=embed&iwloc=near`}
+          title={address}
         />
       </div>
     </Widget>
   );
 }
 
-export function SocialIcons(block: BlockProps) {
+/** Font Awesome names that differ from the network name. */
+const ICONS: Record<string, string> = { facebook: "facebook-f", snapchat: "snapchat-ghost", linkedin: "linkedin-in" };
+
+export function SocialIcons({ links, ...block }: BlockProps & { links: { network: string; url: string }[] }) {
   return (
     <Widget type="social-icons" {...block}>
       <div className="elementor-social-icons-wrapper elementor-grid" role="list">
-        {SOCIAL_LINKS.map((link) => [
-          <span key={link.id} className="elementor-grid-item" role="listitem">
+        {links.map((link, i) => [
+          <span key={i} className="elementor-grid-item" role="listitem">
             <a
-              className={cx("elementor-icon elementor-social-icon", `elementor-social-icon-${link.name}`, link.className)}
-              href={link.href}
+              className={cx("elementor-icon elementor-social-icon", `elementor-social-icon-${link.network}`)}
+              href={link.url}
               target="_blank"
               rel="noopener"
             >
-              <span className="elementor-screen-only">{link.name}</span>
-              <i aria-hidden="true" className={`fab fa-${link.name}`} />
+              <span className="elementor-screen-only">{link.network}</span>
+              <i aria-hidden="true" className={`fab fa-${ICONS[link.network] ?? link.network}`} />
             </a>
           </span>,
           " ",
