@@ -15,7 +15,8 @@ export default function Tabs({
   titles: string[];
   children: ReactNode;
 }) {
-  const [active, setActive] = useState(0);
+  const [chosen, setActive] = useState(0);
+  const active = Math.min(chosen, titles.length - 1);
   const uid = useId();
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -35,7 +36,7 @@ export default function Tabs({
           <div className="e-n-tabs-heading" role="tablist" onKeyDown={onKeyDown}>
             {titles.map((title, i) => (
               <button
-                key={title}
+                key={i}
                 ref={(el) => {
                   buttons.current[i] = el;
                 }}

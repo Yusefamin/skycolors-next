@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Button, Container, Picture, Widget } from "@/components/ui";
-import { HOME_URL, type Lang, ORDER_URL, site } from "@/content/site";
+import { HOME_URL, type Lang, type SiteContent, whatsapp } from "@/content";
 import { asset, cx, withBase } from "@/lib/cx";
 
 const LANGUAGES = { ar: "Arabic", en: "English" } as const;
 
-export default function Header({ lang }: { lang: Lang }) {
-  const t = site[lang];
+export default function Header({ lang, content }: { lang: Lang; content: SiteContent }) {
+  const { general, menu } = content;
   const other: Lang = lang === "ar" ? "en" : "ar";
 
   const nav = useRef<HTMLElement>(null);
@@ -41,7 +41,7 @@ export default function Header({ lang }: { lang: Lang }) {
         <Container id="cee7512" parent>
           <Container id="ab9d4fd" boxed>
             <Container id="478ba5d">
-              <Picture id="4b2400f" src="Frame-2.png" width={266} height={133} alt="Sky Colors" />
+              <Picture id="4b2400f" {...general.logo} alt="Sky Colors" />
             </Container>
             <Container id="7e17f49">
               <Widget
@@ -77,9 +77,9 @@ export default function Header({ lang }: { lang: Lang }) {
                     style={open ? { width: "100vw", maxWidth: "100vw", left, zIndex: 9999 } : undefined}
                   >
                     <ul className="hfe-nav-menu">
-                      {t.menu.map((item) => (
-                        <li key={item.label} className={cx("menu-item", "parent")}>
-                          <a className="hfe-menu-item" href={item.hash ?? withBase(HOME_URL[lang])} onClick={() => setOpen(false)}>
+                      {menu.items.map((item, i) => (
+                        <li key={i} className={cx("menu-item", "parent")}>
+                          <a className="hfe-menu-item" href={item.link || withBase(HOME_URL[lang])} onClick={() => setOpen(false)}>
                             {item.label}
                           </a>
                         </li>
@@ -123,8 +123,12 @@ export default function Header({ lang }: { lang: Lang }) {
             </Container>
             <Container id="824e8fc" className="elementor-hidden-tablet elementor-hidden-mobile">
               <Container id="f562344">
-                <Button id="798747f" className="elementor-widget__width-inherit elementor-align-justify" href={ORDER_URL}>
-                  {t.order}
+                <Button
+                  id="798747f"
+                  className="elementor-widget__width-inherit elementor-align-justify"
+                  href={whatsapp(general.orderPhone)}
+                >
+                  {general.orderButton}
                 </Button>
               </Container>
             </Container>
