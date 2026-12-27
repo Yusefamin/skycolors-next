@@ -1,0 +1,317 @@
+/* Interactive pieces: tabs, materials slider, product popups, floating buttons. */
+
+/* ---- Tabs ---- */
+.tab-panel {
+  display: none;
+}
+.tab-panel.is-active {
+  display: contents;
+}
+
+/* ---- "Our raw materials" slider ---- */
+.materials {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+.materials-track {
+  display: grid;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.materials-slide {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 5px;
+  visibility: hidden;
+}
+.materials-slide.is-active {
+  visibility: visible;
+}
+.materials-row {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+.materials-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+.materials-col img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-right: auto;
+  pointer-events: none;
+}
+.materials-title,
+.materials-text {
+  direction: ltr;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: 400;
+  white-space: pre-line;
+}
+.materials-title {
+  font-family: "Arimo";
+  font-size: 22px;
+  color: #e12229;
+}
+.materials-text {
+  font-family: "Arial";
+  font-size: 20px;
+  color: #090909;
+}
+.materials-slide:first-child .materials-text {
+  font-size: 16px;
+}
+.materials-dots {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 10px;
+  display: flex;
+  justify-content: center;
+}
+.materials-dots button {
+  width: 12px;
+  height: 12px;
+  margin: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50px;
+  background: #f44336;
+  cursor: pointer;
+}
+
+.materials-slide.is-previous {
+  visibility: visible;
+  animation: slide-out 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.materials-slide.is-previous ~ .is-active,
+.materials-slide.is-active:has(~ .is-previous) {
+  animation: slide-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.materials[data-direction="1"] {
+  --from: 100%;
+  --to: -100%;
+}
+.materials[data-direction="-1"] {
+  --from: -100%;
+  --to: 100%;
+}
+@keyframes slide-in {
+  from {
+    transform: translateX(var(--from));
+  }
+}
+@keyframes slide-out {
+  to {
+    transform: translateX(var(--to));
+    visibility: hidden;
+  }
+}
+
+@media (orientation: landscape) and (min-width: 901px) and (max-width: 1199px),
+  (orientation: portrait) and (min-width: 701px) and (max-width: 1199px) {
+  .materials-slide {
+    padding: 30px 80px 70px;
+  }
+}
+@media (orientation: landscape) and (max-width: 900px), (orientation: portrait) and (max-width: 700px) {
+  .materials-slide {
+    padding: 30px 20px 70px;
+  }
+  .materials-row {
+    flex-direction: column;
+  }
+  .materials-col {
+    flex: none;
+  }
+}
+
+/* ---- Product popups ---- */
+[data-popup] {
+  cursor: pointer;
+}
+html.pum-open {
+  overflow: hidden;
+}
+.pum-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1999999999;
+  overflow: auto;
+  overflow-y: scroll;
+  background: rgb(0 0 0 / 14%);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.pum-overlay.is-visible {
+  opacity: 1;
+}
+.pum-overlay,
+.pum-overlay * {
+  box-sizing: border-box;
+}
+.pum-container {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  width: 95%;
+  margin-bottom: 3em;
+  padding: 18px;
+  transform: translateX(-50%);
+  background: #f9f9f9;
+  box-shadow: 1px 1px 3px rgb(2 2 2 / 23%);
+}
+.pum-title {
+  margin-bottom: 16px;
+  font-size: 32px;
+  line-height: 55px;
+  text-align: right;
+  color: #000;
+}
+.pum-content {
+  font-size: 16px;
+  line-height: normal;
+  text-align: right;
+  color: #8c8c8c;
+}
+.pum-content p {
+  margin: 0 0 16px;
+}
+.pum-content img {
+  display: inline;
+  max-width: 100%;
+  height: auto;
+}
+.pum-content .gallery {
+  margin: 0;
+}
+button.pum-close {
+  position: absolute;
+  top: 0;
+  right: -9px;
+  min-width: 1em;
+  margin-top: -34px;
+  padding: 16px;
+  border: 0;
+  border-radius: 50%;
+  background: #f5263f;
+  box-shadow: 1px 1px 3px rgb(2 2 2 / 23%);
+  color: #fff;
+  font: inherit;
+  font-size: 20px;
+  line-height: 9px;
+  cursor: pointer;
+}
+@media (min-width: 1024px) {
+  .pum-container {
+    width: 60%;
+  }
+}
+
+/* ---- Back to top ---- */
+button.progress-wrap {
+  position: fixed;
+  bottom: 50px;
+  left: 50px;
+  z-index: 10000;
+  display: block;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: 46px;
+  background: #fff;
+  box-shadow: inset 0 0 0 2px #ccc;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.2s linear;
+}
+button.progress-wrap.active-progress {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.progress-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 11px;
+  background: #dc1f27;
+  clip-path: polygon(50% 12.5%, 82.5% 45%, 65% 45%, 65% 85%, 35% 85%, 35% 45%, 17.5% 45%);
+}
+.progress-wrap svg {
+  display: block;
+}
+.progress-circle path {
+  fill: none;
+  stroke: #dc1f27;
+  stroke-width: 2px;
+  transition: stroke-dashoffset 0.2s linear;
+}
+
+/* ---- WhatsApp ---- */
+.whatsapp {
+  position: fixed;
+  right: 15px;
+  bottom: 15px;
+  z-index: 99999999;
+  direction: ltr;
+  display: flex;
+  align-items: center;
+}
+.whatsapp svg {
+  display: block;
+}
+.whatsapp-label {
+  display: none;
+  margin: 0 10px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: #25d366;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.whatsapp:hover .whatsapp-label {
+  display: block;
+}
+
+/* ---- Menu ---- */
+.trp-language-switcher-container .trp-flag-image {
+  display: inline-block;
+  margin: -1px 5px;
+  vertical-align: baseline;
+}
+.hfe-nav-menu__toggle {
+  cursor: pointer;
+}
+@media (max-width: 1024px) {
+  .elementor-660 .elementor-element-ed50d6a.elementor-element nav .hfe-nav-menu .sub-menu.sub-menu-open {
+    position: relative;
+    height: auto;
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+/* Blocks with an entrance animation stay visible when JavaScript is off. */
+@media (scripting: none) {
+  .elementor-invisible {
+    visibility: visible;
+  }
+}
