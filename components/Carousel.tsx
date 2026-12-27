@@ -3,13 +3,13 @@
 import { type CSSProperties, useEffect, useRef } from "react";
 import Swiper from "swiper";
 import { A11y, Autoplay, Navigation, Pagination } from "swiper/modules";
-import type { ImageData } from "@/components/ui";
+import type { Photo } from "@/content";
 import { asset, cx } from "@/lib/cx";
 
 type Props = {
   id: string;
   className?: string;
-  images: ImageData[];
+  images: Photo[];
   /** Slides shown on desktop. Tablets show 2, phones 1. */
   slides: number;
   gap: number;
@@ -42,7 +42,7 @@ export default function Carousel({ id, className, images, slides, gap, delay, na
     return () => {
       swiper.destroy(true, true);
     };
-  }, [arrows, delay, gap, slides]);
+  }, [arrows, delay, gap, slides, items.length]);
 
   return (
     <div className={cx("elementor-element", `elementor-element-${id}`, "elementor-widget", "elementor-widget-image-carousel", className)}>

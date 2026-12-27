@@ -1,16 +1,21 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { popups } from "@/content/popups";
-import type { Lang } from "@/content/site";
+import type { Photo, SiteContent } from "@/content";
 import { asset, cx } from "@/lib/cx";
 
-/** Listens for clicks on any element with `data-popup="<id>"` and shows its gallery. */
-export default function ProductPopups({ lang }: { lang: Lang }) {
+/** Gallery thumbnails fit in 300 x 300 pixels. */
+function thumbnail({ width, height }: Photo) {
+  const scale = Math.min(300 / width, 300 / height, 1);
+  return { width: Math.round(width * scale), height: Math.round(height * scale) };
+}
+
+/** Listens for clicks on any element with `data-popup="<box number>"` and shows its gallery. */
+export default function ProductPopups({ boxes }: { boxes: SiteContent["products"]["boxes"] }) {
   const [openId, setOpenId] = useState<string | null>(null);
   const [visible, setVisible] = useState(false);
   const closeButton = useRef<HTMLButtonElement>(null);
-  const popup = popups.find((item) => item.id === openId);
+  const popup = openId === null ? undefined : boxes[Number(openId)];
 
   const close = useCallback(() => {
     setVisible(false);
@@ -27,7 +32,7 @@ export default function ProductPopups({ lang }: { lang: Lang }) {
   }, []);
 
   useEffect(() => {
-    if (!openId) return;
+    if (openId === null) return;
     const root = document.documentElement;
     root.classList.add("pum-open", "pum-open-overlay");
     const frame = requestAnimationFrame(() => setVisible(true));
@@ -48,15 +53,15 @@ export default function ProductPopups({ lang }: { lang: Lang }) {
     >
       <div className="pum-container pum-responsive pum-responsive-medium">
         <div className="pum-title" id="popup-title">
-          {popup.title[lang]}
+          {popup.popupTitle}
         </div>
         <div className="pum-content">
-          <p>{popup.text}</p>
+          <p>{popup.popupText}</p>
           <div className="gallery gallery-columns-3 gallery-size-medium">
-            {popup.images.map((image) => (
-              <figure key={image.src} className="gallery-item">
+            {popup.photos.map((image, i) => (
+              <figure key={i} className="gallery-item">
                 <div className={cx("gallery-icon", image.height > image.width ? "portrait" : "landscape")}>
-                  <img src={asset(image.src)} width={image.width} height={image.height} alt="" />
+                  <img src={asset(image.src)} {...thumbnail(image)} alt="" />
                 </div>
               </figure>
             ))}

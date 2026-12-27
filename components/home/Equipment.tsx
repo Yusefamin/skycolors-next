@@ -1,7 +1,7 @@
 import { Container, Heading, ImageBox, Picture } from "@/components/ui";
-import type { HomeContent } from "@/content/home";
+import type { SiteContent } from "@/content";
 
-export default function Equipment({ t }: { t: HomeContent["equipment"] }) {
+export default function Equipment({ t }: { t: SiteContent["equipment"] }) {
   return (
     <Container id="3de58ebc" parent>
       <Container id="7d3f99e3" boxed>
@@ -10,14 +10,14 @@ export default function Equipment({ t }: { t: HomeContent["equipment"] }) {
           className="elementor-position-right elementor-vertical-align-middle"
           animation="fadeInDown"
           image={{ src: "Group-1000000994.png", width: 38, height: 32 }}
-          title={t.box1.title}
+          title={t.title}
         />
         <Heading id="5e66cced" animation="fadeInDown">
-          {t.heading1}
+          {t.text}
         </Heading>
       </Container>
       <Container id="17e00dfd" boxed>
-        <Picture id="51f4d6fa" src="equipment.jpg" width={1536} height={1024} />
+        <Picture id="51f4d6fa" {...t.image} />
       </Container>
     </Container>
   );

@@ -1,14 +1,23 @@
 "use client";
 
 import { type PointerEvent, useRef, useState } from "react";
-import { materials } from "@/content/materials";
+import type { SiteContent } from "@/content";
 import { asset, cx } from "@/lib/cx";
 
 /** "Our raw materials" slider: horizontal, loops, swipe or dots. */
-export default function MaterialsSlider({ id, className }: { id: string; className?: string }) {
-  const [{ active, previous, direction }, setState] = useState({ active: 0, previous: -1, direction: 1 });
+export default function MaterialsSlider({
+  id,
+  className,
+  slides,
+}: {
+  id: string;
+  className?: string;
+  slides: SiteContent["materials"]["slides"];
+}) {
+  const [{ active: chosen, previous, direction }, setState] = useState({ active: 0, previous: -1, direction: 1 });
   const startX = useRef<number | null>(null);
-  const count = materials.length;
+  const count = slides.length;
+  const active = Math.min(chosen, count - 1);
 
   const go = (index: number, dir = index > active ? 1 : -1) => {
     if (index !== active) setState({ active: (index + count) % count, previous: active, direction: dir });
@@ -30,9 +39,9 @@ export default function MaterialsSlider({ id, className }: { id: string; classNa
             onPointerUp={onPointerUp}
             onPointerLeave={() => (startX.current = null)}
           >
-            {materials.map((item, i) => (
+            {slides.map((item, i) => (
               <div
-                key={item.title}
+                key={i}
                 className={cx("materials-slide", i === active && "is-active", i === previous && "is-previous")}
                 aria-hidden={i !== active}
               >
@@ -42,15 +51,17 @@ export default function MaterialsSlider({ id, className }: { id: string; classNa
                     <div className="materials-text">{item.text}</div>
                   </div>
                   <div className="materials-col">
-                    <img src={asset(item.image.src)} width={item.image.width} height={item.image.height} alt="" draggable={false} />
+                    {item.image && (
+                      <img src={asset(item.image.src)} width={item.image.width} height={item.image.height} alt="" draggable={false} />
+                    )}
                   </div>
                 </div>
               </div>
             ))}
           </div>
           <div className="materials-dots">
-            {materials.map((item, i) => (
-              <button key={item.title} type="button" aria-label={item.title} aria-current={i === active} onClick={() => go(i)} />
+            {slides.map((item, i) => (
+              <button key={i} type="button" aria-label={item.title} aria-current={i === active} onClick={() => go(i)} />
             ))}
           </div>
         </div>

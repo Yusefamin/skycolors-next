@@ -1,8 +1,8 @@
-import { WHATSAPP_CHAT_URL } from "@/content/site";
+import { whatsapp } from "@/content";
 
-export default function WhatsAppButton() {
+export default function WhatsAppButton({ phone }: { phone: string }) {
   return (
-    <a className="whatsapp" href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener" aria-label="WhatsApp us">
+    <a className="whatsapp" href={whatsapp(phone)} target="_blank" rel="noopener" aria-label="WhatsApp us">
       <span className="whatsapp-label">WhatsApp us</span>
       <svg width="50" height="50" viewBox="0 0 1024 1024" aria-hidden="true">
         <defs>

@@ -315,3 +315,20 @@ button.progress-wrap.active-progress {
     visibility: visible;
   }
 }
+
+/* ---- Extra social networks that can be added in the admin panel ---- */
+.fa-facebook-f::before {
+  content: "\f39e";
+}
+.fa-snapchat-ghost::before {
+  content: "\f2ac";
+}
+.fa-youtube::before {
+  content: "\f167";
+}
+.fa-twitter::before {
+  content: "\f099";
+}
+.fa-linkedin-in::before {
+  content: "\f0e1";
+}

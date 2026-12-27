@@ -1,12 +1,15 @@
 import { Container, Heading, ImageBox, Picture, Divider } from "@/components/ui";
-import type { HomeContent } from "@/content/home";
+import type { SiteContent } from "@/content";
 
-export default function WhySkyColors({ t }: { t: HomeContent["whySkyColors"] }) {
+/** Style blocks for the list, in order. Extra lines reuse them. */
+const OFFER_BLOCKS = ["2560b624", "26190212", "7061cdd4", "68ca5b7a", "667753a"];
+
+export default function WhySkyColors({ t }: { t: SiteContent["why"] }) {
   return (
     <Container id="c6923ec" parent>
       <Container id="15f9a70a" anchor="about-us" className="about-us" boxed>
         <Container id="5ff06e15">
-          <Picture id="72a23e27" animation="fadeInLeft" src="why-sky-colors.jpg" width={1536} height={1024} />
+          <Picture id="72a23e27" animation="fadeInLeft" {...t.image} />
         </Container>
         <Container id="4d485792">
           <ImageBox
@@ -14,48 +17,23 @@ export default function WhySkyColors({ t }: { t: HomeContent["whySkyColors"] }) 
             className="elementor-position-right elementor-vertical-align-middle elementor-position-right"
             animation="fadeInDown"
             image={{ src: "Group-1000000994.png", width: 38, height: 32 }}
-            title={t.box1.title}
+            title={t.title}
           />
           <Heading id="3c3db6fd" animation="fadeInDown">
-            {t.heading1}
+            {t.text}
           </Heading>
           <Divider id="1aa25b2f" className="elementor-widget-divider--view-line" />
-          <Heading id="48cde5f">{t.heading2}</Heading>
-          <ImageBox
-            id="2560b624"
-            className="elementor-position-right elementor-vertical-align-top"
-            animation="fadeInRight"
-            image={{ src: "Frame-1.png", width: 24, height: 26 }}
-            title={t.box2.title}
-          />
-          <ImageBox
-            id="26190212"
-            className="elementor-position-right elementor-vertical-align-top"
-            animation="fadeInRight"
-            image={{ src: "Group.png", width: 24, height: 26 }}
-            title={t.box3.title}
-          />
-          <ImageBox
-            id="7061cdd4"
-            className="elementor-position-right elementor-vertical-align-top"
-            animation="fadeInRight"
-            image={{ src: "Frame-1.png", width: 24, height: 26 }}
-            title={t.box4.title}
-          />
-          <ImageBox
-            id="68ca5b7a"
-            className="elementor-position-right elementor-vertical-align-top"
-            animation="fadeInRight"
-            image={{ src: "Group.png", width: 24, height: 26 }}
-            title={t.box5.title}
-          />
-          <ImageBox
-            id="667753a"
-            className="elementor-position-right elementor-vertical-align-top"
-            animation="fadeInRight"
-            image={{ src: "Group.png", width: 24, height: 26 }}
-            title={t.box6.title}
-          />
+          <Heading id="48cde5f">{t.offerTitle}</Heading>
+          {t.offers.map((offer, i) => (
+            <ImageBox
+              key={i}
+              id={OFFER_BLOCKS[i % OFFER_BLOCKS.length]}
+              className="elementor-position-right elementor-vertical-align-top"
+              animation="fadeInRight"
+              image={{ src: i % 2 || i === 4 ? "Group.png" : "Frame-1.png", width: 24, height: 26 }}
+              title={offer.name}
+            />
+          ))}
         </Container>
       </Container>
     </Container>
