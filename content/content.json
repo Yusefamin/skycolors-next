@@ -1,0 +1,1155 @@
+{
+  "general": {
+    "logo": {
+      "src": "Frame-2.png",
+      "width": 266,
+      "height": 133
+    },
+    "footerLogo": {
+      "src": "Frame-2-1.png",
+      "width": 234,
+      "height": 117
+    },
+    "orderButton": {
+      "ar": "اطلب منتجك الآن",
+      "en": "Order now"
+    },
+    "orderPhone": "966553000294",
+    "chatPhone": "966507495094",
+    "mapAddress": "3574 طريق عمر بن الخطاب الفرعي، 7595, Al Malaz, Riyadh 12842, Saudi Arabia",
+    "mapLink": "https://www.google.com/maps/place/Sky+Colors+Advertising+Agency/@24.6537014,46.7488254,17z/data=!3m1!4b1!4m6!3m5!1s0x3e2f067f740b1653:0x3341dbd8c8c82693!8m2!3d24.6537014!4d46.7488254!16s%2Fg%2F11fylyv2yn",
+    "social": [
+      {
+        "network": "instagram",
+        "url": "https://www.instagram.com/skycolorksa"
+      },
+      {
+        "network": "tiktok",
+        "url": "https://www.tiktok.com/@skycolorksa"
+      },
+      {
+        "network": "tiktok",
+        "url": "https://www.tiktok.com/@skycolorksa"
+      }
+    ]
+  },
+  "menu": {
+    "items": [
+      {
+        "label": {
+          "ar": "الرئيسية",
+          "en": "Home"
+        },
+        "link": ""
+      },
+      {
+        "label": {
+          "ar": "من نحن",
+          "en": "About us"
+        },
+        "link": "#about-us"
+      },
+      {
+        "label": {
+          "ar": "مراحل العمل",
+          "en": "Work stages"
+        },
+        "link": "#work"
+      },
+      {
+        "label": {
+          "ar": "خاماتنا",
+          "en": "خاماتنا"
+        },
+        "link": "#services"
+      },
+      {
+        "label": {
+          "ar": "منتاجاتنا",
+          "en": "Our products"
+        },
+        "link": "#products"
+      },
+      {
+        "label": {
+          "ar": "اراء العملاء",
+          "en": "Customer reviews"
+        },
+        "link": "#client"
+      },
+      {
+        "label": {
+          "ar": "عملاؤنا",
+          "en": "Our clients"
+        },
+        "link": "#our-client"
+      },
+      {
+        "label": {
+          "ar": "تواصل معنا",
+          "en": "Contact us"
+        },
+        "link": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "title": {
+      "ar": "مرحباً بكم في سما الألوان",
+      "en": "Welcome to Sama Alwan"
+    },
+    "text": {
+      "ar": "شركة سما الألوان تعد من الشركات السعودية الرائدة في مجال حلول الطباعة والتغليف الفاخر وتهدف إلى تقديم خدمات متكاملة تجمع بين الابتكار والجودة لتلبية احتياجات مختلف القطاعات من خلال فريق عمل يتمتع بخبرات متخصصة ومهارات عالية بما يضمن توفير حلول مخصصة تعكس هوية العلامات التجارية وتعزز من حضورها في السوق السعودي.",
+      "en": "شركة سما الألوان تعد من الشركات السعودية الرائدة في مجال حلول الطباعة والتغليف الفاخر وتهدف إلى تقديم خدمات متكاملة تجمع بين الابتكار والجودة لتلبية احتياجات مختلف القطاعات من خلال فريق عمل يتمتع بخبرات متخصصة ومهارات عالية بما يضمن توفير حلول مخصصة تعكس هوية العلامات التجارية وتعزز من حضورها في السوق السعودي."
+    },
+    "banner": {
+      "ar": "عالم التغليف الراقي .. بأعلي معايير الجودة و الإبتكار",
+      "en": "The world of high-end packaging... with the highest standards of quality and innovation."
+    },
+    "image": {
+      "src": "Screenshot_2025-07-28_225344-removebg-preview.png",
+      "width": 637,
+      "height": 392
+    }
+  },
+  "why": {
+    "title": {
+      "ar": "لماذا سما الألوان ؟",
+      "en": "Why are the colors sky?"
+    },
+    "text": {
+      "ar": "لأننا ندمج بين التصميم الراقي، التنفيذ الدقيق، والخدمة المتميزة. نعمل كمستشار وشريك لعملائنا لنقدم لهم تغليفًا يُظهر منتجاتهم بالشكل الذي يليق بها",
+      "en": "Because we combine high-end design, meticulous execution, and outstanding service, we act as a consultant and partner to our clients, providing them with packaging that truly showcases their products."
+    },
+    "image": {
+      "src": "why-sky-colors.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    "offerTitle": {
+      "ar": "ماذا نقدم؟ نقدم حلول تغليف فاخرة تشمل",
+      "en": "What do we offer? We offer premium packaging solutions including:"
+    },
+    "offers": [
+      {
+        "name": {
+          "ar": "تصنيع العلب الفاخرة",
+          "en": "Manufacture of luxury boxes"
+        }
+      },
+      {
+        "name": {
+          "ar": "تصنيع العلب الورقية والكرتونية",
+          "en": "Manufacture of paper and cardboard boxes"
+        }
+      },
+      {
+        "name": {
+          "ar": "تصنيع الأكياس الورقية والفاخرة",
+          "en": "Manufacturing of paper and luxury bags"
+        }
+      },
+      {
+        "name": {
+          "ar": "تصنيع الكاش والستيكر رول",
+          "en": "Cash and sticker roll manufacturing"
+        }
+      },
+      {
+        "name": {
+          "ar": "تصنيع المطبوعات التسويقية والتجارية",
+          "en": "Manufacturing marketing and commercial printed materials"
+        }
+      }
+    ]
+  },
+  "mission": {
+    "missionTitle": {
+      "ar": "رسالتنا",
+      "en": "Our message"
+    },
+    "missionText": {
+      "ar": " تحويل الأفكار إلى منتجات ملموسة بتغليف ذكي يعكس هوية العميل ويعزز من مكانته التنافسية",
+      "en": " Transforming ideas into tangible products with smart packaging that reflects the customer's identity and enhances their competitive position."
+    },
+    "visionTitle": {
+      "ar": "رؤيتنا",
+      "en": "Our vision"
+    },
+    "visionText": {
+      "ar": " أن نكون الخيار الأفضل في المملكة والمنطقة في مجال الطباعة والتغليف الفاخر من خلال الابتكار، الجودة، السعر، والدقة في التنفيذ",
+      "en": " To be the best choice in the Kingdom and the region in the field of printing and luxury packaging through innovation, quality, price, and precision in execution."
+    }
+  },
+  "values": {
+    "title": {
+      "ar": "قيمنا",
+      "en": "Our values"
+    },
+    "text": {
+      "ar": " تحويل الأفكار إلى منتجات ملموسة بتغليف ذكي يعكس هوية العميل ويعزز من مكانته التنافسية",
+      "en": " Transforming ideas into tangible products with smart packaging that reflects the customer's identity and enhances their competitive position."
+    },
+    "image": {
+      "src": "bus1-removebg-preview-1.png",
+      "width": 593,
+      "height": 384
+    },
+    "items": [
+      {
+        "name": {
+          "ar": "الجودة أولاً",
+          "en": "Quality first"
+        },
+        "icon": {
+          "src": "Screenshot-2025-08-17-153824.png",
+          "width": 172,
+          "height": 158
+        }
+      },
+      {
+        "name": {
+          "ar": "الشفافية",
+          "en": "Transparency"
+        },
+        "icon": {
+          "src": "Screenshot-2025-08-17-153905.png",
+          "width": 170,
+          "height": 177
+        }
+      },
+      {
+        "name": {
+          "ar": "الشغف بالتفاصيل",
+          "en": "Passion for detail"
+        },
+        "icon": {
+          "src": "Screenshot-2025-08-17-153931.png",
+          "width": 165,
+          "height": 172
+        }
+      },
+      {
+        "name": {
+          "ar": "الإلتزام بالمواعيد",
+          "en": "Punctuality"
+        },
+        "icon": {
+          "src": "Screenshot-2025-08-17-153845.png",
+          "width": 205,
+          "height": 173
+        }
+      },
+      {
+        "name": {
+          "ar": "الإبتكار",
+          "en": "Innovation"
+        },
+        "icon": {
+          "src": "Screenshot-2025-08-17-153917.png",
+          "width": 182,
+          "height": 162
+        }
+      }
+    ]
+  },
+  "stages": {
+    "title": {
+      "ar": "مراحل العمل",
+      "en": "Work stages"
+    },
+    "items": [
+      {
+        "title": {
+          "ar": "الاستشارة والتخطيط",
+          "en": "Consulting and planning"
+        },
+        "text": {
+          "ar": "نجمع احتياجات العميل ونقدم له الخيارات الانسب من حيث المواد التصميم الاسلوب",
+          "en": "We gather the client's needs and provide him with the most suitable options in terms of materials, design, and style."
+        }
+      },
+      {
+        "title": {
+          "ar": "التصميم",
+          "en": "Design"
+        },
+        "text": {
+          "ar": "يعمل فريق التصميم علي تنفيذ رؤيةالعميل باسلوب ابداعي يعكس عملية هوايتك التجارية",
+          "en": "The design team works to implement the client's vision in a creative way that reflects their brand identity."
+        }
+      },
+      {
+        "title": {
+          "ar": "الاعتماد والانتاج",
+          "en": "Accreditation and production"
+        },
+        "text": {
+          "ar": "بعد اعتماد التصميم يتم بدء مرحلة الانتاج باستخدام احدث المنتجات",
+          "en": "After the design is approved, the production phase begins using the latest equipment."
+        }
+      },
+      {
+        "title": {
+          "ar": "التسليم",
+          "en": "Delivery"
+        },
+        "text": {
+          "ar": "نضــــــــــــــــــــــــــــــــــمن دقة التنفيذ وجــــودة المنتــــج حتي لـــــحظة التصميم",
+          "en": "We guarantee the accuracy of execution and the quality of the product up to the moment of design."
+        }
+      }
+    ]
+  },
+  "materials": {
+    "title": {
+      "ar": "خاماتنا في سما الألوان",
+      "en": "Our raw materials in Sama Alwan"
+    },
+    "text": {
+      "ar": "تحرص شركة سما الألوان على اختيار أفضل الخامات بعناية فائقة، لتقديم حلول تغليف راقية تضمن جودة استثنائية تلائم احتياجات كل منتج على حدة. تختلف الخامات المستخدمة حسب نوع التغليف ومتطلبات العميل،",
+      "en": "Sama Alwan is keen to carefully select the finest materials to provide high-end packaging solutions that guarantee exceptional quality tailored to the needs of each individual product. The materials used vary depending on the type of packaging and customer requirements."
+    },
+    "slides": [
+      {
+        "title": {
+          "ar": "الكرتون المقوى",
+          "en": "الكرتون المقوى"
+        },
+        "text": {
+          "ar": "كرتون مقوّى فاخر بسماكات من 800جم حتى 2500جم يمنح منتجك حضورًا أنيقًا وحماية متينة.",
+          "en": "كرتون مقوّى فاخر بسماكات من 800جم حتى 2500جم يمنح منتجك حضورًا أنيقًا وحماية متينة."
+        },
+        "image": {
+          "src": "rigid-board.jpg",
+          "width": 1182,
+          "height": 1182
+        }
+      },
+      {
+        "title": {
+          "ar": "الورق المقوى",
+          "en": "الورق المقوى"
+        },
+        "text": {
+          "ar": "ورق فاخر بسماكات من 250جم حتى 350جم يمنح العلب والأكياس مظهرًا أنيقًا ولمسة متينة تعكس جودة المنتج.",
+          "en": "ورق فاخر بسماكات من 250جم حتى 350جم يمنح العلب والأكياس مظهرًا أنيقًا ولمسة متينة تعكس جودة المنتج."
+        },
+        "image": {
+          "src": "paperboard.jpg",
+          "width": 1600,
+          "height": 1600
+        }
+      },
+      {
+        "title": {
+          "ar": "الكرتون المضلع",
+          "en": "الكرتون المضلع"
+        },
+        "text": {
+          "ar": "كرتون مضلع عالي الجودة يمنح منتجاتك قوة في الحماية مع خفة في الوزن ليجمع بين المتانة والعملية في التغليف والشحن.",
+          "en": "كرتون مضلع عالي الجودة يمنح منتجاتك قوة في الحماية مع خفة في الوزن ليجمع بين المتانة والعملية في التغليف والشحن."
+        },
+        "image": {
+          "src": "corrugated-board.png",
+          "width": 417,
+          "height": 267
+        }
+      },
+      {
+        "title": {
+          "ar": "ستيكر وكاش رول\n​",
+          "en": "ستيكر وكاش رول\n​"
+        },
+        "text": {
+          "ar": "خامة ستيكر عالية الجودة تضمن التصاقًا مثاليًا ومتانة تدوم طويلاً إلى جانب خامة كاش رول حرارية بسماكات متنوعة تمنح وضوحًا ممتازًا وسرعة في الطباعة.",
+          "en": "خامة ستيكر عالية الجودة تضمن التصاقًا مثاليًا ومتانة تدوم طويلاً إلى جانب خامة كاش رول حرارية بسماكات متنوعة تمنح وضوحًا ممتازًا وسرعة في الطباعة."
+        },
+        "image": {
+          "src": "stickers-cash-roll.jpg",
+          "width": 1500,
+          "height": 1125
+        }
+      },
+      {
+        "title": {
+          "ar": "المنسوجات",
+          "en": "المنسوجات"
+        },
+        "text": {
+          "ar": "نوفر خامات منسوجة فاخرة ومتنوعة تشمل القماش، الجلد، السدو، الخيش، والكتان، لتمنح منتجاتك طابعًا مميزًا يجمع بين الأناقة والمتانة ويعكس هوية عصرية أو تراثية حسب اختيارك",
+          "en": "نوفر خامات منسوجة فاخرة ومتنوعة تشمل القماش، الجلد، السدو، الخيش، والكتان، لتمنح منتجاتك طابعًا مميزًا يجمع بين الأناقة والمتانة ويعكس هوية عصرية أو تراثية حسب اختيارك"
+        },
+        "image": {
+          "src": "textiles.jpg",
+          "width": 500,
+          "height": 500
+        }
+      }
+    ]
+  },
+  "products": {
+    "title": {
+      "ar": "منتجاتنا",
+      "en": "Our products"
+    },
+    "text": {
+      "ar": "العلب الورقية ذات الطابع المميز. بفضل كونها علب ذات سمات خاصة   يستوحى حجمها وتصميمها من المنتج. تضيف لمنتجك تفاصيل تجعله في مصاف المنتجات المميزة والمتفردة بعنوانها وتفاصيلها الساحرة. نمتلك الخبرة العصرية لمواكبة تفاصيل العناصر والتصاميم المستوحاة من عناصر منتجك. يضيف لنا الإلهام المتجدد اختيار درجات اللون من بين آلاف الألوان. تنتشر هذه العلب بين أوساط المنتجات التجارية. نضيف في عالم التغليف الراقي ما يميز منتجك من بين منافسيه.",
+      "en": "Distinctive paper boxes. These boxes have a unique character, their size and design inspired by the product. They add a unique touch to your product, making it stand out from the crowd with their unique design and charming details. We have the modern expertise to keep up with the details of the elements and designs inspired by your product. Our renewed inspiration adds a choice of thousands of color shades. These boxes are prevalent among commercial products. We bring a touch of elegance to the world of packaging, making your product stand out from the competition."
+    },
+    "galleries": [
+      {
+        "title": {
+          "ar": "العلب الكرتونية",
+          "en": "cardboard boxes"
+        },
+        "photos": [
+          {
+            "src": "set7_8_montor-683x1024.jpg",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "set7_7_montor-724x1024.jpg",
+            "width": 724,
+            "height": 1024
+          },
+          {
+            "src": "set7_6_montor-724x1024.jpg",
+            "width": 724,
+            "height": 1024
+          },
+          {
+            "src": "set7_5_montor-683x1024.jpg",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "set7_4_montor-683x1024.jpg",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "set7_3_montor-683x1024.jpg",
+            "width": 683,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "بوكسات المنتجات الفاخرة",
+          "en": "Luxury product boxes"
+        },
+        "photos": [
+          {
+            "src": "montor_ok_1.jpg",
+            "width": 1600,
+            "height": 1066
+          },
+          {
+            "src": "montor_ok_2.jpg",
+            "width": 1066,
+            "height": 1600
+          },
+          {
+            "src": "montor_ok_3.jpg",
+            "width": 1066,
+            "height": 1600
+          },
+          {
+            "src": "montor_ok_7.jpg",
+            "width": 1600,
+            "height": 1066
+          },
+          {
+            "src": "montor_ok_6.jpg",
+            "width": 1600,
+            "height": 1066
+          },
+          {
+            "src": "montor_ok_8.jpg",
+            "width": 1600,
+            "height": 1066
+          },
+          {
+            "src": "montor_ok_5.jpg",
+            "width": 1600,
+            "height": 1066
+          },
+          {
+            "src": "montor_ok_4.jpg",
+            "width": 1600,
+            "height": 1066
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "أكياس فاخره",
+          "en": "luxury bags"
+        },
+        "photos": [
+          {
+            "src": "montor_ok_bags_5-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_bags_2-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_bags_8-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_bags_4-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_bags_3-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          null,
+          {
+            "src": "montor_ok_bags_6-1024x682.jpg",
+            "width": 1024,
+            "height": 682
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "أكياس تسوق",
+          "en": "shopping bags"
+        },
+        "photos": [
+          {
+            "src": "montor_ok_last_8-1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_7-1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_6-1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_5-1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_4-1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_2-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_1-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_last_3-682x1024.jpg",
+            "width": 682,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "ستيكر رول-كاش رول",
+          "en": "stiker and roll"
+        },
+        "photos": [
+          {
+            "src": "montor_ok_stickers_5-819x1024.jpg",
+            "width": 819,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_stickers_4-819x1024.jpg",
+            "width": 819,
+            "height": 1024
+          },
+          {
+            "src": "Artboard-3-copy-13-2x_wp-576x1024.webp",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_stickers_2-240x300.jpg",
+            "width": 240,
+            "height": 300
+          },
+          {
+            "src": "montor_ok_stickers_1-240x300.jpg",
+            "width": 240,
+            "height": 300
+          },
+          {
+            "src": "Artboard-3-copy-10-2x_wp-576x1024.webp",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "src": "montor_ok_stickers_7-240x300.jpg",
+            "width": 240,
+            "height": 300
+          },
+          {
+            "src": "montor_ok_stickers_6-240x300.jpg",
+            "width": 240,
+            "height": 300
+          },
+          {
+            "src": "Artboard-2-copy-10-2x_wp-576x1024.webp",
+            "width": 576,
+            "height": 1024
+          }
+        ]
+      }
+    ],
+    "boxesTitle": {
+      "ar": "العلب الورقية",
+      "en": "paper boxes"
+    },
+    "boxes": [
+      {
+        "name": {
+          "ar": "علب الشوكولاة",
+          "en": "chocolate boxes"
+        },
+        "image": {
+          "src": "box_red_ultra.webp",
+          "width": 800,
+          "height": 1200
+        },
+        "popupTitle": {
+          "ar": "علب الشوكولاتة الفاخرة",
+          "en": "علب الشوكولاتة الفاخرة"
+        },
+        "popupText": {
+          "ar": "نقدّم علب شوكولاتة فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتمنح منتجاتك مظهرًا مميزًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب الهدايا والمناسبات الخاصة وتضيف لمسة فخامة لا تُنسى.",
+          "en": "نقدّم علب شوكولاتة فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتمنح منتجاتك مظهرًا مميزًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب الهدايا والمناسبات الخاصة وتضيف لمسة فخامة لا تُنسى."
+        },
+        "photos": [
+          {
+            "src": "1_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "2_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "5_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "3_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "6_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "box_white_ultra-724x1024.webp",
+            "width": 724,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب الحلويات",
+          "en": "candy boxes"
+        },
+        "image": {
+          "src": "box_lafashi_ultra.webp",
+          "width": 800,
+          "height": 1200
+        },
+        "popupTitle": {
+          "ar": "علب الحلويات",
+          "en": "candy boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب حلويات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على طزاجة الحلويات وتبرزها بشكل جذاب يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للهدايا والمناسبات الخاصة، لتضيف لمسة فخامة لا تُنسى وتجربة مميزة من أول نظرة.",
+          "en": "نقدّم علب حلويات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على طزاجة الحلويات وتبرزها بشكل جذاب يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للهدايا والمناسبات الخاصة، لتضيف لمسة فخامة لا تُنسى وتجربة مميزة من أول نظرة."
+        },
+        "photos": [
+          {
+            "src": "6_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "5_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "4_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "3_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "2_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "1_transparent_wp-1-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب العود",
+          "en": "Oud boxes"
+        },
+        "image": {
+          "src": "box_parfum_ultra.webp",
+          "width": 848,
+          "height": 1200
+        },
+        "popupTitle": {
+          "ar": "علب العود",
+          "en": "Oud boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب عود فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على قيمة العود وتمنحه عرضًا راقيًا يعكس فخامة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للهدايا والمناسبات الخاصة، لتضيف لمسة تميّز وفخامة لا تُنسى.",
+          "en": "نقدّم علب عود فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على قيمة العود وتمنحه عرضًا راقيًا يعكس فخامة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للهدايا والمناسبات الخاصة، لتضيف لمسة تميّز وفخامة لا تُنسى."
+        },
+        "photos": [
+          {
+            "src": "6_transparent_wp-2-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "5_transparent_wp-2-768x512.webp",
+            "width": 768,
+            "height": 512
+          },
+          {
+            "src": "4_transparent_wp-2-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "3_transparent_wp-2-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "2_transparent_wp-2-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "1_transparent_wp-2-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب وجبات",
+          "en": "Meal boxes"
+        },
+        "image": {
+          "src": "1414_cut_wp.webp",
+          "width": 1413,
+          "height": 2000
+        },
+        "popupTitle": {
+          "ar": "علب وجبات",
+          "en": "Meal boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب وجبات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على جودة الطعام وتمنح وجباتك مظهرًا احترافيًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب المطاعم وخدمات التوصيل والمناسبات المختلفة، وتضيف لمسة تميز وتجربة راقية لا تُنسى.",
+          "en": "نقدّم علب وجبات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتحافظ على جودة الطعام وتمنح وجباتك مظهرًا احترافيًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب المطاعم وخدمات التوصيل والمناسبات المختلفة، وتضيف لمسة تميز وتجربة راقية لا تُنسى."
+        },
+        "photos": [
+          {
+            "src": "1_web-724x1024.webp",
+            "width": 724,
+            "height": 1024
+          },
+          {
+            "src": "2_web-683x1024.webp",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "3_web-683x1024.webp",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "4_web-683x1024.webp",
+            "width": 683,
+            "height": 1024
+          },
+          {
+            "src": "1616_cut_wp-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "99_cut_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب الكيك",
+          "en": "cake boxes"
+        },
+        "image": {
+          "src": "box_transparent_ultra.webp",
+          "width": 848,
+          "height": 1200
+        },
+        "popupTitle": {
+          "ar": "علب الكيك",
+          "en": "cake boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب كيك فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة للحفاظ على الكيك بشكل آمن وجذاب، وتمنح منتجاتك مظهرًا مميزًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب المناسبات الخاصة والهدايا، لتضيف لمسة فخامة وتجربة لا تُنسى من أول نظرة.",
+          "en": "نقدّم علب كيك فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة للحفاظ على الكيك بشكل آمن وجذاب، وتمنح منتجاتك مظهرًا مميزًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب المناسبات الخاصة والهدايا، لتضيف لمسة فخامة وتجربة لا تُنسى من أول نظرة."
+        },
+        "photos": [
+          {
+            "src": "22_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "11_transparent_wp-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "6_transparent_wp-3-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "5_transparent_wp-3-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "4_transparent_wp-4-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "3_compressed-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب التوزيعات",
+          "en": "Distribution boxes"
+        },
+        "image": {
+          "src": "box_cocara_ultra.webp",
+          "width": 800,
+          "height": 1200
+        },
+        "popupTitle": {
+          "ar": "علب التوزيعات",
+          "en": "Distribution boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب توزيعات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتمنح توزيعاتك مظهرًا راقيًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للمناسبات والاحتفالات والهدايا، لتضيف لمسة فخامة وتجربة مميزة لا تُنسى.",
+          "en": "نقدّم علب توزيعات فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة لتمنح توزيعاتك مظهرًا راقيًا يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة خصيصًا للمناسبات والاحتفالات والهدايا، لتضيف لمسة فخامة وتجربة مميزة لا تُنسى."
+        },
+        "photos": [
+          {
+            "src": "7_wp_transparent-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "6_wp_transparent-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "4_wp_transparent-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "3_wp_transparent-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "2_wp_transparent-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          },
+          {
+            "src": "1_wp_transparent-723x1024.webp",
+            "width": 723,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "علب العسل",
+          "en": "honey boxes"
+        },
+        "image": {
+          "src": "assaloon_box_wp.webp",
+          "width": 1024,
+          "height": 1536
+        },
+        "popupTitle": {
+          "ar": "علب العسل",
+          "en": "honey boxes"
+        },
+        "popupText": {
+          "ar": "نقدّم علب عسل فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة للحفاظ على جودة العسل وتقديمه بشكل راقٍ يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب الهدايا والمناسبات الخاصة، وتضيف لمسة فخامة وتجربة مميزة لا تُنسى.",
+          "en": "نقدّم علب عسل فاخرة بتصميمات عصرية وجودة عالية، تجمع بين الأناقة والمتانة للحفاظ على جودة العسل وتقديمه بشكل راقٍ يعكس قيمة علامتك التجارية. حلولنا في التغليف مصممة لتناسب الهدايا والمناسبات الخاصة، وتضيف لمسة فخامة وتجربة مميزة لا تُنسى."
+        },
+        "photos": [
+          {
+            "src": "box_5_wp-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "box_4_wp-1-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "box_3_wp-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "box_2_wp-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          },
+          {
+            "src": "box_1_wp-682x1024.webp",
+            "width": 682,
+            "height": 1024
+          }
+        ]
+      }
+    ]
+  },
+  "equipment": {
+    "title": {
+      "ar": "معداتنا وتقنياتنا",
+      "en": "Our equipment and technology"
+    },
+    "text": {
+      "ar": "نفتخر باندماجنا ضمن خطة تطوير شاملة أدت الى إمتلاكنا معدات طباعة حديثة بالكامل موديل 2024 ونمتلك خط انتاج لقسم العلب الفاخرة مزود بتقنيات الفل أوتوماتيك، ومعدات حديثة ومميزة لمراحل ما بعد الطباعة لضمان الكفاءة والسرعة والجودة ، كما تمتلك الشركة شريك استراتيجي لتصنيع الكاش رول والستيكر رول بتقنيات عالية الجودة ومكائن تصنيع حديثة ومتخصصة لمواكبة التميز في السوق",
+      "en": "We are proud to be integrated into a comprehensive development plan that has led to our possession of fully modern printing equipment, model 2024. We have a production line for the luxury boxes department equipped with fully automatic technologies, and modern and distinctive equipment for the post-printing stages to ensure efficiency, speed and quality. The company also has a strategic partner for the manufacture of cash rolls and sticker rolls with high-quality technologies and modern and specialized manufacturing machines to keep pace with excellence in the market."
+    },
+    "image": {
+      "src": "equipment.jpg",
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  "reviews": {
+    "title": {
+      "ar": "اراء العملاء",
+      "en": "Customer reviews"
+    },
+    "text": {
+      "ar": "نفخر بالتعامل مع نخبة من العلامات التجارية في مجالات الشوكولاته والحلويات و العطور ومستحضرات التجميلو الأزياء والإكسسواراتو القهوة والمشروبات و الشركات الحكومية والخاصة والمشاريع المستجدة",
+      "en": "We are proud to deal with a select group of brands in the fields of chocolate, sweets, perfumes, cosmetics, fashion, accessories, coffee, beverages, government and private companies, and emerging projects."
+    },
+    "photos": [
+      {
+        "src": "IMG-20250705-WA0054.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0055.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0056.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0058.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0059.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0060.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0061.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0062.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0063.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0064.webp",
+        "width": 718,
+        "height": 281
+      },
+      {
+        "src": "IMG-20250705-WA0065.webp",
+        "width": 718,
+        "height": 281
+      }
+    ]
+  },
+  "contact": {
+    "title": {
+      "ar": "تواصل معنا",
+      "en": "Contact us"
+    },
+    "addressTitle": {
+      "ar": "العنوان",
+      "en": "address"
+    },
+    "address": {
+      "ar": "الرياض - المملكة العربية السعودية",
+      "en": "Riyadh - of Saudi Arabia"
+    },
+    "hoursTitle": {
+      "ar": "مواعيد العمل",
+      "en": "Working hours"
+    },
+    "hours": {
+      "ar": "من السبت الى الاربعاء من 9 ص الى 9 م الخميس من 9 ص الى 2م",
+      "en": "Saturday to Wednesday, 9 AM to 9 PM; Thursday, 9 AM to 2 PM"
+    }
+  },
+  "banner": {
+    "text": {
+      "ar": "قم بطلب المنتج الخاص بك الآن بكل سهولة ...",
+      "en": "With Sama Colors, order your product now with ease..."
+    },
+    "button": {
+      "ar": "اطلب منتجك الان",
+      "en": "Order now"
+    }
+  },
+  "footer": {
+    "text": {
+      "ar": "في سما الألوان نقدم للعملاء تجربة فريدة ومخصصة تتميز بالجودة العالية والإبداع في التخطيط والتصميم والتنفيذ. ونضمن توفير حلول تغليف فريدة ومميزة تساعد العملاء على الإبتكار المتجدد في سوقهم حيث تتحول الرؤية إلى تميز ملموس.",
+      "en": "At Sama Alwan, we offer clients a unique and personalized experience characterized by high quality and creativity in planning, design, and execution. We guarantee to provide unique and distinctive packaging solutions that help clients innovate in their markets, transforming vision into tangible excellence."
+    },
+    "menu": [
+      {
+        "label": {
+          "ar": "الرئيسية",
+          "en": "Home"
+        },
+        "link": ""
+      },
+      {
+        "label": {
+          "ar": "من نحن",
+          "en": "About us"
+        },
+        "link": "#about-us"
+      },
+      {
+        "label": {
+          "ar": "مراحل العمل",
+          "en": "Work stages"
+        },
+        "link": "#work"
+      },
+      {
+        "label": {
+          "ar": "آراء العملاء",
+          "en": "آراء العملاء"
+        },
+        "link": "#client"
+      },
+      {
+        "label": {
+          "ar": "عملاؤنا",
+          "en": "Our clients"
+        },
+        "link": "#our-client"
+      },
+      {
+        "label": {
+          "ar": "تواصل معنا",
+          "en": "Contact us"
+        },
+        "link": "#contact"
+      }
+    ],
+    "rights": {
+      "ar": "كل الحقوق محفوظة 2025 لشركة سما الألوان للدعاية و الإعلان",
+      "en": "All rights reserved 2025 to Sama Alwan Advertising and Publicity Company"
+    }
+  }
+}
