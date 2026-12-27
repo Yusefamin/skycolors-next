@@ -36,14 +36,14 @@
 }
 
 /*
- * On the original site the bold Tajawal files fail to load, so all bold text
- * (menu, "Order now", "Customer reviews") is shown in Arial Bold.
- * This keeps that look. To use real Tajawal Bold, point these at the 700 files instead.
+ * On the original site the bold Tajawal files fail to load, so bold text (menu,
+ * "Order now", "Customer reviews") is shown in the visitor's own system font.
+ * This empty face keeps that look. For real Tajawal Bold, point it at the 700 files.
  */
 @font-face {
   font-family: "Tajawal";
   font-weight: 600 900;
-  src: local("Arial Bold"), local("Arial-BoldMT");
+  src: local("Tajawal Bold is not loaded on the original site");
 }
 
 @font-face {
